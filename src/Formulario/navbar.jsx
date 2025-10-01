@@ -17,7 +17,7 @@ const styles = {
     backgroundColor: "#282c34",
     padding: "10px 20px",
     display: "flex",
-    justifyContent: "center", // centramos el título
+    justifyContent: "center", 
     alignItems: "center",
     color: "#fff",
     zIndex: 1000,
